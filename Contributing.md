@@ -31,7 +31,9 @@ git checkout wiki
 git merge --squash fork-wiki/master
 git commit
 ```
-* Issue the PR with your new change deck
+* Issue a PR for me to pull the changes from `fork/wiki` to `trezor-tails/wiki`
+* Once pulled I'll settle the merge on the backend.
+
 ## Submitting-a-PR
 
 ## Testing
