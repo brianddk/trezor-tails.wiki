@@ -1,6 +1,6 @@
 ## Wiki-Contributions
 
-I've made a [wiki]() branch for the sole purpose of accepting PRs for the wiki.  I regularly merge it with the hidden master wiki repo.  There are two workflows I could imagine someone doing:
+I've made a [wiki]() branch for the sole purpose of accepting PRs for this wiki.  I regularly merge it with the hidden master wiki repo.  There are two workflows I could imagine someone doing:
 
 #### Making changes directly to the source
 
