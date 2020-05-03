@@ -1,5 +1,37 @@
 ## Wiki-Contributions
 
+I've made a [wiki]() branch for the sole purpose of accepting PRs for the wiki.  I regularly merge it with the hidden master wiki repo.  There are two workflows I could imagine someone doing:
+
+#### Making changes directly to the source
+
+1. Fork [trezor-tails]()
+2. Checkout the wiki branch of trezor-tails
+3. Make the desired change and push it to your fork
+4. Issue a PR for me to pull the changes from `fork/wiki` to `trezor-tails/wiki`
+5. Once pulled I'll settle the merge on the backend.
+
+#### Making the change WYSIWIG style to your own wiki clone
+
+* Fork [trezor-tails]()
+* In your fork, create a wiki and initialize some random page
+* Add the remote for your `.wiki` repo
+```
+git remote add fork-wiki <uri-of-fork.wiki>
+git fetch --all
+```
+* Push `origin/wiki` to `fork-wiki/master`:
+```
+git checkout -t origin/wiki
+git push --force fork-wiki wiki:master
+```
+* Make your changes WYSIWYG in the wiki on your fork
+* Merge the changes back to your wiki branch for PR
+```
+git checkout wiki
+git merge --squash fork-wiki/master
+git commit
+```
+* Issue the PR with your new change deck
 ## Submitting-a-PR
 
 ## Testing
