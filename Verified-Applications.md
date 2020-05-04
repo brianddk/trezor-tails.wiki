@@ -29,7 +29,7 @@ Chromium is the open-source upstream base for the popular Chrome browser.  Unfor
 
 ## Magnum
 
-Requires modules `{brave}`
+Requires modules `{brave_browser}`
 
 ## Electron-Cash
 
@@ -41,15 +41,15 @@ Requires modules `{electrum}`, suggested modules `{python-trezor}`
 
 ## MyEtherWallet
 
-Requires modules `{brave, bridge}`
+Requires modules `{brave_browser, bridge}`
 
 ## MyCrypto
 
-Requires modules `{brave, bridge}`
+Requires modules `{brave_browser, bridge}`
 
 ## Trezor-Beta-Wallet
 
-Can be used by either installing `{brave}`, or `{bridge, ttb_bridge}`
+Can be used by either installing `{brave_browser}`, or `{bridge, ttb_bridge}`
 
 ## Trezor-Bridge
 
@@ -59,7 +59,7 @@ Todo
 
 ## Trezor-Password-Manger
 
-Requires modules `{brave}`
+Requires modules `{brave_browser}`
 
 Todo
 
@@ -69,7 +69,7 @@ Todo
 
 Optional ways to use it:
 * Through Tor Browser `{bridge, ttp_bridge}`
-* Through Brave Browser `{brave}`
+* Through Brave Browser `{brave_browser}`
 
 Todo
 
