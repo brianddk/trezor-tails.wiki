@@ -1,10 +1,10 @@
 ## Wiki-Contributions
 
-I've made a [wiki]() branch for the sole purpose of accepting PRs for this wiki.  I regularly merge it with the hidden master wiki repo.  There are two workflows I could imagine someone doing:
+I've made a [wiki](https://github.com/brianddk/trezor-tails/tree/wiki) branch for the sole purpose of accepting PRs for this wiki.  I regularly merge it with the hidden master wiki repo.  There are two workflows I could imagine someone doing:
 
 #### Making changes directly to the source
 
-1. Fork [trezor-tails]()
+1. Fork [trezor-tails](https://github.com/brianddk/trezor-tails)
 2. Checkout the wiki branch of trezor-tails
 3. Make the desired change and push it to your fork
 4. Issue a PR for me to pull the changes from `fork/wiki` to `trezor-tails/wiki`
@@ -12,7 +12,7 @@ I've made a [wiki]() branch for the sole purpose of accepting PRs for this wiki.
 
 #### Making the change WYSIWIG style to your own wiki clone
 
-* Fork [trezor-tails]()
+* Fork [trezor-tails](https://github.com/brianddk/trezor-tails)
 * In your fork, create a wiki and initialize some random page
 * Add the remote for your `.wiki` repo
 ```
@@ -35,6 +35,12 @@ git commit
 * Once pulled I'll settle the merge on the backend.
 
 ## Submitting-a-PR
+
+I welcome everyone to submit a pull-request for any applications or documentation that they feel should be updated.  My goal of this project was to always provide a quick stop-gap way to update a Tails install with new features.
+
+If your issue a PR, it would be best to do it against `master`.  I often have a development or `scratch` branch, but  I'll probably rebase that before I bring it back to master.  Also, please consider squashing your changes before issuing a PR.
+
+Also, as stated above, I do encourage anyone to add to this wiki.  Issuing a PR against a wiki is a bit harder than it needs to be.  Hopefully github will address that in some future release, but it is what it is for now.  Please see the [[wiki contributions|Contributing#Wiki Contributions]] section above for more details.
 
 ## Testing
 
