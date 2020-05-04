@@ -7,7 +7,7 @@ Todo
 
 ## TrezorCTL
 
-Requires modules `{python_trezor}`, suggested module `{electrum}`
+Requires modules `{python_trezor}`, suggested module `{electrum_btc}`
 
 [TrezorCTL](https://wiki.trezor.io/Using_trezorctl_commands_with_Trezor) is the official command line utility for interfacing with your Trezor wallet.  It is nice to have this in a self contained isolated OS since some of the install procedures for some OSes can be difficult, though likely less difficult than this module.
 
@@ -17,7 +17,7 @@ As noted in the [[TrezorLib|Verified-Applications#TrezorLib]] section, installin
 
 ## TrezorLib
 
-Requires modules `{python_trezor}`, suggested module `{electrum}`
+Requires modules `{python_trezor}`, suggested module `{electrum_btc}`
 
 [TrezorLib](https://wiki.trezor.io/API#Python-trezor) (aka python-trezor) is installed as part of [[TrezorCTL|Verified-Applications#TrezorCTL]].  Though `trezorctl` uses the `python-trezor` libraries extensively, it is not the only consumer.  Other applications such as Electrum will use it as well.  Unfortunately, as of this writing, the latest edition of TrezorLib (v0.12.0) is incompatible with the latest version of Electrum (v3.3.8).  To fix this install the Electrum module in this repo since it puts Electrum in an AppImage deployment.
 
@@ -33,11 +33,11 @@ Requires modules `{brave_browser}`
 
 ## Electron-Cash
 
-Requires modules `{electron-cash}`
+Requires modules `{electron_bch}`
 
 ## Electrum
 
-Requires modules `{electrum}`, suggested modules `{python_trezor}`
+Requires modules `{electrum_btc}`, suggested modules `{python_trezor}`
 
 ## MyEtherWallet
 
