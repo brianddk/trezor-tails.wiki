@@ -1,5 +1,7 @@
 ## Brave-Browser
 
+Requires modules `{brave_browser}`
+
 Todo
 
 - [ ] Take `user_namespace` hack out of module
@@ -29,15 +31,23 @@ Chromium is the open-source upstream base for the popular Chrome browser.  Unfor
 
 ## Magnum
 
-Requires modules `{brave_browser}`
+Requires modules `{brave_browser}` or `{chromium}`
+
+Magnum is a popular multi-coin Trezor web-wallet.  Since this wallet uses WebUSB, it requires either `brave_browser` or `chromium`
 
 ## Electron-Cash
 
 Requires modules `{electron_bch}`
 
+Electron Cash is a clone of Electrum tailored to Bitcion Cash (BCH).
+
 ## Electrum
 
 Requires modules `{electrum_btc}`, suggested modules `{python_trezor}`
+
+Electrum is a popular Bitcoin wallet.  Although Tails comes pre-loaded with Electrum, if you install the `python_trezor` module you will need to load the `electrum_btc` module as well.  This is due to a conflict in the python libraries that Electrum was originally coded for and the updates that the `python_trezor` provides.
+
+Since this module installs the full Electrum AppImage, all conflicts are resolved.
 
 ## MyEtherWallet
 
@@ -53,6 +63,8 @@ Can be used by either installing `{brave_browser}`, or `{bridge, ttb_bridge}`
 
 ## Trezor-Bridge
 
+Requires modules `{bridge}`
+
 Todo
 
 - [ ] Take TTB enablement out and move to a new `{ttb_bridge}` module
@@ -66,6 +78,8 @@ Todo
 - [ ] Determine if there is any work to persist extensions
 
 ## Trezor-Web-Wallet
+
+Can be used by either installing `{brave_browser}`, or `{bridge, ttb_bridge}`
 
 Optional ways to use it:
 * Through Tor Browser `{bridge, ttp_bridge}`
