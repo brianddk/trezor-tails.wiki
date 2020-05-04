@@ -31,17 +31,6 @@ Chromium is the open-source upstream base for the popular Chrome browser.  Unfor
 
 Requires modules `{brave}`
 
-## Crypto-Wallet
-
-***Blocked by Cloudflare***
-
-Todo
-
-- [ ] Move to WIP
-- [ ] Try with system proxy on Tor
-- [ ] Try with other Brave channels
-- [ ] Try with Chrome
-
 ## Electron-Cash
 
 Requires modules `{electron-cash}`
