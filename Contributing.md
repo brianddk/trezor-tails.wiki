@@ -40,7 +40,9 @@ I welcome everyone to submit a pull-request for any applications or documentatio
 
 If your issue a PR, it would be best to do it against `master`.  I often have a development or `scratch` branch, but  I'll probably rebase that before I bring it back to master.  Also, please consider squashing your changes before issuing a PR.
 
-Also, as stated above, I do encourage anyone to add to this wiki.  Issuing a PR against a wiki is a bit harder than it needs to be.  Hopefully github will address that in some future release, but it is what it is for now.  Please see the [[wiki contributions|Contributing#Wiki Contributions]] section above for more details.
+I've included some instructions in the [[testing|Contributing#Testing]] section about how to create a Tails VM to do basic sanity checks on your PRs.  Obviously, please ensure you run changes through the paces to ensure it doesn't introduce issues.
+
+Also, as stated above, I do encourage anyone to add to this wiki.  Issuing a PR against a wiki is a bit harder than it needs to be.  Hopefully github will address that in some future release, but it is what it is for now.  Please see the [[wiki contributions|Contributing#Wiki-Contributions]] section above for more details.
 
 ## Testing
 
@@ -50,7 +52,7 @@ I do all my testing through VirtualBox VM.  The `template.ovf` VM (without drive
 
 I'll go through the basic steps using the `VBoxManage` commands since they are the same on Windows, Mac and Linux.  Your free to use the GUI if you like, you should be able to discern what is happening here
 
-* Download `tails-amd64-4.5.img` `tails-amd64-4.5.img.sig` from the USB stick [download page](https://tails.boum.org/install/download/index.en.html).
+* Download `tails-amd64-4.5.img` and `tails-amd64-4.5.img.sig` from the USB stick [download page](https://tails.boum.org/install/download/index.en.html).
 * Download [tails-signing.key](https://tails.boum.org/tails-signing.key) from the tails [PGP page](https://tails.boum.org/doc/about/openpgp_keys/index.en.html)
 * Import the key into GPG: `gpg2 --import tails-signing.key`
 * Sign the key:
