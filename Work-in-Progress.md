@@ -98,3 +98,15 @@ Request to 'eth-enclave://get-chain-code/' failed with error: Error: No device c
     at asyncGeneratorStep (/tmp/.mount_linux-bVt1gd/app/resources/app.asar/main.js:24067:103)
     at _next (/tmp/.mount_linux-bVt1gd/app/resources/app.asar/main.js:24069:194)
 ```
+
+## Crypto-Wallet
+
+***Blocked by Cloudflare***
+
+Todo
+
+- [x] Move to WIP
+- [ ] Try with system proxy on Tor
+- [ ] Try with other Brave channels
+- [ ] Try with Chrome
+
