@@ -4,6 +4,8 @@ The current release of Tails as of this writing Tails v4.5.  The `devl` builds o
 
 ## Bisq
 
+***BLOCKED*** [Issue #3987](https://github.com/bisq-network/bisq/issues/3987) logged against Bisq
+
 Bisq (aka Bitsquare) is a decentralized exchange (DEX) protocol.  They release a client (bisq) which members of the exchange can run in order to join the DEX to issue and make trades.  Bisq is very focused on anonymity and privacy making them a good addition to any Tails toolset, but since their wallets are based on escrows, there doesn't seem to be a clear path for Trezor support.  In either case, it might still be fun to add it.
 
 Work items to do to make Bisq work.
