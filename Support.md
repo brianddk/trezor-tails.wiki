@@ -30,5 +30,5 @@ These are all coins of no value that I simply collect as one may collect bottle 
     <tr><td>LTC testnet P2PKH </td><td><a href="https://testnet.litecore.io/address/mpaMBuoJ7ZiiJhmRZVvDT3JPncZV7XTeyy">mpaMBuoJ7ZiiJhmRZVvDT3JPncZV7XTeyy</a></td></tr>
     <tr><td>LTC testnet P2SH segwit </td><td><a href="https://testnet.litecore.io/address/QUxTX3549WNyGKPun1fXJhthfWbSSKWxaL">QUxTX3549WNyGKPun1fXJhthfWbSSKWxaL</a></td></tr>
     <tr><td>ETH Robsten </td><td><a href="https://ropsten.etherscan.io/address/0xF7A1009746850D1581AB8b4A87bf5810775925fe">0xF7A1009746850D1581AB8b4A87bf5810775925fe</a></td></tr>
-    <tr><td>ETH Rinkeby </td><td><a href="https://rinkeby.etherscan.io/address/0x042b19E19e857dB8B28939bA0F94920aca83d2f9">0x042b19E19e857dB8B28939bA0F94920aca83d2f9</a></td></tr>
+    <tr><td>ETH Rinkeby or RIN-ERC20 </td><td><a href="https://rinkeby.etherscan.io/address/0x042b19E19e857dB8B28939bA0F94920aca83d2f9">0x042b19E19e857dB8B28939bA0F94920aca83d2f9</a></td></tr>
   </table>
