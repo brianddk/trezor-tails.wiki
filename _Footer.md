@@ -4,7 +4,6 @@ This is the project [[Wiki|Home]].  To make changes, review [[wiki contributions
 
 <details>
 <summary>Expand for donation addresses</summary>
-
 &nbsp;
 
 This project and work is not sponsored, so other priorities take precedence.  If this is something you really enjoyed, or wish to place a bounty on a specific request, donations are welcome.  But if you just want to give a thumbs up without putting any money down, consider one of the donation addresses listed in the [[testnet / valueless|Support#Testnet--Valueless-Coins]] section or simply use one of my [[referral links|Support#Brave--BAT--Referrals]] below.
