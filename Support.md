@@ -2,7 +2,7 @@ If you need support or find an issue, simply [submit your issue](../issues/new/c
 
 ## Donations
 
-This project and work is not sponsored, so other priorities take precedence.  If this is something you really enjoyed, or wish to place a bounty on a specific request, donations are welcome.  But if you just want to give a thumbs up without putting any money down, consider one of the donation addresses listed in the [[testnet / valueless|Support#Testnet--Valueless-Coins]] section below.
+This project and work is not sponsored, so other priorities take precedence.  If this is something you really enjoyed, or wish to place a bounty on a specific request, donations are welcome.  But if you just want to give a thumbs up without putting any money down, consider one of the donation addresses listed in the [[testnet / valueless|Support#Testnet--Valueless-Coins]] section or simply use one of my [[referral links|Support#Brave--BAT--Referrals]] below.
 
 ### Mainnet / Production Coins
 
@@ -17,6 +17,10 @@ If you don't see a coin you would like to contribute, simply [open an issue](../
     <tr><td>LTC P2SH Segwit</td><td><a href="https://ltc1.trezor.io/address/MKcAge42cX6WZnnPfFGJAxReUYZUbsi6t3">MKcAge42cX6WZnnPfFGJAxReUYZUbsi6t3</a></td></tr>
     <tr><td>Etherum or any ERC20 token </td><td><a href="https://etherscan.io/address/0xBc72A79357Ff7A59265725ECB1A9bFa59330DB4b">0xBc72A79357Ff7A59265725ECB1A9bFa59330DB4b</a></td></tr>
   </table>
+
+### Brave / BAT / Referrals
+
+If your browsing with the [Brave browser](https://brave.com/bri541) you can tip BAT directly from your browser.  Just click the red triangle BAT icon in the URL bar to send a tip.  You could also use my referrals for a Trezor wallet, or [Coinbase](https://www.coinbase.com/join/51d3b6d15292df353a000008), [Binance](https://www.binance.com/?ref=11716666), or [CashApp](https://cash.app/app/VGDKRBT) account.  If you join Coinbase, please use Pro, and read the TOS.  Assuming your ok with all that, you could try to sign-up to earn [XLM](https://coinbase.com/earn/xlm/invite/hc8jwk96), [EOS](https://coinbase.com/earn/eos/invite/6mtrf1w4), or [OXT](https://coinbase.com/earn/oxt/invite/4txq1d3n) though I think many of those grant faucets may now be dry.   Please let me know if any actually work.
 
 ### Testnet / Valueless Coins
 
